@@ -1,1 +1,26 @@
 
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.*
+
+# PostgreSQL / credentials
+profiles.yml
+
+# dbt generated files
+**/target/
+**/dbt_packages/
+**/logs/
+
+# Power BI temporary files
+*.tmp
+*.bak
+
+# System
+.DS_Store
+Thumbs.db
+
