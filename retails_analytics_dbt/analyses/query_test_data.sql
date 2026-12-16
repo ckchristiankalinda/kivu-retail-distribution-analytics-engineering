@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM {{ ref("int_sales_validated")}}

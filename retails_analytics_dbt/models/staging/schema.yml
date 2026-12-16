@@ -1,0 +1,80 @@
+
+version: 2
+
+models:
+
+  - name: stg_sales
+    description: "Standardized sales transactions."
+    columns:
+      - name: sale_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: sale_date
+        data_tests:
+          - not_null
+
+      - name: store_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_stores')
+                field: store_id
+
+      - name: product_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+
+  - name: stg_products
+    columns:
+      - name: product_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_stores
+    columns:
+      - name: store_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_inventory
+    columns:
+      - name: inventory_id
+        data_tests:
+          - unique
+          - not_null
+      - name: store_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_stores')
+                field: store_id
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id

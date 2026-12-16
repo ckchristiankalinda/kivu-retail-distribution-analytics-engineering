@@ -1,0 +1,9 @@
+SELECT 
+    product_id,
+    product_name,
+    category,
+    brand,
+    unit_cost,
+    selling_price,
+    reorder_level
+FROM{{ref('stg_products')}}
