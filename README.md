@@ -312,7 +312,7 @@ kivu-retail-distribution-analytics/
 │
 ├── docs/
 │
-├── scripts/
+├
 │
 ├── .gitignore
 └── README.md
