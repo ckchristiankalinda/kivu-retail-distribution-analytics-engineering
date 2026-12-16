@@ -91,39 +91,7 @@ The dataset represents a fictional retail business and is intended for analytica
 
 The solution follows a layered analytical architecture.
 
-```text
-             SOURCE DATA
-                  |
-                  v
-          PYTHON / PANDAS
-        Data preparation
-                  |
-                  v
-             POSTGRESQL
-                  |
-                  v
-             RAW LAYER
-       Original operational tables
-                  |
-                  v
-            STAGING LAYER
-       Standardization and cleaning
-                  |
-                  v
-         INTERMEDIATE LAYER
-      Validation and business logic
-                  |
-                  v
-              MARTS LAYER
-       Facts and dimensions
-                  |
-                  v
-              POWER BI
-       Data model, DAX and reports
-                  |
-                  v
-        BUSINESS INSIGHTS
-```
+![Data_architecture](docsi/data_architecture.png)
 
 ### Data Transformation Layers
 
