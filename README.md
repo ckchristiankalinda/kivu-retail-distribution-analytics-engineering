@@ -1,6 +1,6 @@
 # Kivu Retail Distribution | Retail Analytics & Business Intelligence
 
-**An end-to-end Retail Analytics project using  PostgreSQL, dbt and Power BI to transform raw retail data into reliable business insights.**
+**An end-to-end Retail Analytics Engineering project using  PostgreSQL, dbt and Power BI to transform raw retail data into reliable business insights.**
 
 ---
 
