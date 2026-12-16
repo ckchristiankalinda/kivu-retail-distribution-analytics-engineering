@@ -16,6 +16,8 @@ This project focuses on building an end-to-end analytics solution that transform
 
 The objective is not simply to visualize sales figures, but to provide management with a clearer understanding of business performance and the information needed to make better commercial and operational decisions.
 
+![Executive Overview](power_bi/01_dashboard.png)
+
 ## 2. Business Problem
 
 Retail businesses need reliable information to understand how their operations are performing. However, having sales, product, customer, store and inventory data stored separately makes it difficult to obtain a consistent view of the business.
