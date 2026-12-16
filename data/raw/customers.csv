@@ -1,0 +1,301 @@
+customer_id,customer_name,customer_type,city
+C0001,Fiston Masudi,Individual,Goma
+C0002,Hôtel Zawadi,Small Business,Goma
+C0003,Esther Kalala,Individual,Goma
+C0004,Esther Byamungu,Individual,Goma
+C0005,Jacques Ilunga,Individual,Kinshasa
+C0006,Solange Baraka,Individual,Goma
+C0007,Grossiste Le Lac,Small Business,Kinshasa
+C0008,Pascal Masudi,Individual,Bukavu
+C0009,Béatrice Lukusa,Individual,Bukavu
+C0010,Épicerie Espoir,Small Business,Kinshasa
+C0011,Chantal Kasongo,Individual,Kinshasa
+C0012,Cantine Tumaini,Small Business,Kinshasa
+C0013,Espérance Cirhuza,Individual,Kinshasa
+C0014,Sylvie Safari,Individual,Bukavu
+C0015,Gloire Nsimba,Individual,Kinshasa
+C0016,Grace Mwamba,Individual,kinshasa
+C0017,Olivier Mpiana,Individual,Goma
+C0018,Désiré Nsimba,Individual,Bukavu
+C0019,Chantal Bahati,Individual,Kinshasa
+C0020,Chantal Tshibangu,Individual,Kinshasa
+C0021,Jacques Banza,Individual,Kinshasa
+C0022,Trésor Ngoy,Individual,Goma
+C0023,Dieudonné Tshibangu,Individual,Goma
+C0024,Héritier Baraka,Individual,Goma
+C0025,Nadine Banza,Individual,Kinshasa
+C0026,Kiosque Mapendo,Small Business,Kinshasa
+C0027,Marie Masudi,Individual,Kinshasa
+C0028,Grossiste Nyota,Small Business,Goma
+C0029,Pascal Ilunga,Individual,Kinshasa
+C0030,Cantine Chez Papa Joseph,Small Business,Bukavu
+C0031,Désiré Baraka,Individual,Bukavu
+C0032,Hôtel Étoile du Sud,Small Business,Goma
+C0033,Fiston Ilunga,Individual,Kinshasa
+C0034,Grace Mukendi,Individual,Bukavu
+C0035,Sylvie Katembo,Individual,Bukavu
+C0036,Trésor Nsimba,Individual,Goma
+C0037,Héritier Murhula,Individual,Bukavu
+C0038,Jacques Masudi,Individual,Kinshasa
+C0039,Clarisse Murhula,Individual,Bukavu
+C0040,Prosper Mbuyi,Individual,Goma
+C0041,Buvette Fraternité,Small Business,Kinshasa
+C0042,Dépôt Fraternité,Small Business,Kinshasa
+C0043,Dieudonné Bahati,Individual,Goma
+C0044,Cantine Les Volcans,Small Business,Kinshasa
+C0045,Sylvie Murhula,Individual,Kinshasa
+C0046,Hôtel Espoir,Small Business,Bukavu
+C0047,Espérance Mukendi,Individual,Kinshasa
+C0048,Merveille Banza,Individual,Goma
+C0049,Dépôt Espoir,Small Business,Bukavu
+C0050,Désiré Murhula,Individual,Kinshasa
+C0051,Nadine Bisimwa,Individual,Kinshasa
+C0052,Marie Kitoko,Individual,Goma
+C0053,Aimé Safari,Individual,Bukavu
+C0054,Fiston Mukendi,Individual,Bukavu
+C0055,Olivier Masudi,Individual,Kinshasa
+C0056,Gloire Lukusa,Individual,Bukavu
+C0057,Désiré Lukusa,Individual,Bukavu
+C0058,Buvette Kivu Plaza,Small Business,Kinshasa
+C0059,Solange Kahindo,Individual,Kinshasa
+C0060,Dépôt Chez Mama Grace,Small Business,Kinshasa
+C0061,Hôtel Les Volcans,Small Business,Kinshasa
+C0062,Restaurant Le Lac,Small Business,Kinshasa
+C0063,Héritier Bisimwa,Individual,Kinshasa
+C0064,Épicerie Imani,Small Business,Bukavu
+C0065,Dieudonné Nsimba,Individual,Goma
+C0066,Marie Mbuyi,Individual,Goma
+C0067,Chantal Ngoy,Individual,Goma
+C0068,Gloire Ngoy,Individual,Goma
+C0069,Héritier Mpiana,Individual,Kinshasa
+C0070,Dieudonné Mukendi,Individual,Bukavu
+C0071,Grace Bisimwa,Individual,Goma
+C0072,Patrick Katembo,Individual,Kinshasa
+C0073,Nadine Cirhuza,Individual,Kinshasa
+C0074,Jean Ngoy,Individual,Goma
+C0075,Épicerie Baraka,Small Business,Bukavu
+C0076,Trésor Mukendi,Individual,Bukavu
+C0077,Héritier Kambale,Individual,Goma
+C0078,Sylvie Ngoy,Individual,Kinshasa
+C0079,Restaurant Fraternité,Small Business,Bukavu
+C0080,Dieudonné Mbuyi,Individual,Bukavu
+C0081,Boutique La Providence,Small Business,Bukavu
+C0082,Aimé Kasongo,Individual,Kinshasa
+C0083,Prosper Cirhuza,Individual,Kinshasa
+C0084,Boutique Tumaini,Small Business,Goma
+C0085,,Individual,Bukavu
+C0086,,Individual,Goma
+C0087,Marie Bahati,Individual,Bukavu
+C0088,Grossiste Kivu Plaza,Small Business,Bukavu
+C0089,,Individual,Kinshasa
+C0090,Grossiste Jambo,Small Business,Goma
+C0091,Nadine Katembo,Individual,Kinshasa
+C0092,Désiré Mukendi,Individual,Bukavu
+C0093,Olivier Ilunga,Individual,Goma
+C0094,Béatrice Ilunga,Individual,Bukavu
+C0095,Chantal Kahindo,Individual,Goma
+C0096,Désiré Mbuyi,Individual,Bukavu
+C0097,Fiston Bisimwa,Individual,Goma
+C0098,Chantal Cirhuza,Individual,Goma
+C0099,Merveille Nsimba,Individual,Goma
+C0100,Grace Mpiana,Individual,Kinshasa
+C0101,Aimé Murhula,Individual,Goma
+C0102,Buvette Chez Papa Joseph,Small Business,Goma
+C0103,Hôtel Amani,Small Business,Goma
+C0104,Héritier Mbuyi,Individual,Kinshasa
+C0105,Dépôt Soleil,Small Business,Kinshasa
+C0106,Prosper Kambale,Individual,Kinshasa
+C0107,Restaurant Baraka,Small Business,Kinshasa
+C0108,Désiré Mumbere,Individual,Kinshasa
+C0109,Dieudonné Murhula,Individual,Goma
+C0110,Buvette La Providence,Small Business,Goma
+C0111,Alimentation Étoile du Sud,Small Business,Kinshasa
+C0112,Grossiste Zawadi,Small Business,Kinshasa
+C0113,Trésor Mumbere,Individual,Bukavu
+C0114,Restaurant Chez Mama Grace,Small Business,Goma
+C0115,Kiosque Soleil,Small Business,Kinshasa
+C0116,Sylvie Tshibangu,Individual,Kinshasa
+C0117,Nadine Mwamba,Individual,Goma
+C0118,Dieudonné Ilunga,Individual,Bukavu
+C0119,Merveille Kahindo,Individual,Goma
+C0120,Buvette Safari,Small Business,Bukavu
+C0121,Clarisse Kambale,Individual,Kinshasa
+C0122,Désiré Katembo,Individual,Bukavu
+C0123,Héritier Kasongo,Individual,Kinshasa
+C0124,Aimé Masudi,Individual,Kinshasa
+C0125,Sylvie Mpiana,Individual,Goma
+C0126,Béatrice Mpiana,Individual,Kinshasa
+C0127,Gloire Bahati,Individual,Goma
+C0128,Hôtel Du Peuple,Small Business,Kinshasa
+C0129,Clarisse Mbuyi,Individual,Goma
+C0130,Désiré Byamungu,Individual,Goma
+C0131,Olivier Mumbere,Individual,Bukavu
+C0132,Fiston Murhula,Individual,Goma
+C0133,Grossiste Imani,Small Business,Bukavu
+C0134,Espérance Kambale,Individual,Bukavu
+C0135,Béatrice Kambale,Individual,Kinshasa
+C0136,Buvette Baraka,Small Business,Goma
+C0137,Aimé Baraka,Individual,Bukavu
+C0138,Solange Mwamba,Individual,Bukavu
+C0139,Sylvie Masudi,Individual,Goma
+C0140,Grace Ngoy,Individual,Goma
+C0141,Béatrice Kalala,Individual,Bukavu
+C0142,Cantine Du Peuple,Small Business,Bukavu
+C0143,Kiosque Chez Papa Joseph,Small Business,Kinshasa
+C0144,Esther Nsimba,Individual,Goma
+C0145,Merveille Lukusa,Individual,Kinshasa
+C0146,Héritier Mumbere,Individual,Goma
+C0147,Sylvie Baraka,Individual,Goma
+C0148,Fiston Nsimba,Individual,Kinshasa
+C0149,Dieudonné Ngoy,Individual,Kinshasa
+C0150,Patrick Masudi,Individual,Goma
+C0151,Olivier Banza,Individual,Bukavu
+C0152,,Small Business,Kinshasa
+C0153,Hôtel Imani,Small Business,Kinshasa
+C0154,Marie Tshibangu,Individual,Kinshasa
+C0155,Kiosque La Providence,Small Business,Kinshasa
+C0156,Alimentation Fraternité,Small Business,Kinshasa
+C0157,Héritier Masudi,Individual,Goma
+C0158,Grossiste Umoja,Small Business,Goma
+C0159,Joseph Mukendi,Individual,Bukavu
+C0160,Restaurant Safari,Small Business,Goma
+C0161,Alimentation Imani,Small Business,Goma
+C0162,Dépôt Kivu Plaza,Small Business,Kinshasa
+C0163,Hôtel Chez Papa Joseph,Small Business,Bukavu
+C0164,Prosper Mpiana,Individual,Kinshasa
+C0165,Jacques Murhula,Individual,Kinshasa
+C0166,Dépôt Nyota,Small Business,Bukavu
+C0167,Alimentation Zawadi,Small Business,Goma
+C0168,Jacques Mumbere,Individual,Bukavu
+C0169,Pascal Kahindo,Individual,Goma
+C0170,Nadine Kambale,Individual,Goma
+C0171,Esther Mbuyi,Individual,Goma
+C0172,Grossiste Mapendo,Small Business,Bukavu
+C0173,Dépôt La Providence,Small Business,Bukavu
+C0174,Grace Kasongo,Individual,Bukavu
+C0175,Olivier Murhula,Individual,Kinshasa
+C0176,Restaurant Jambo,Small Business,Goma
+C0177,Grossiste Espoir,Small Business,Bukavu
+C0178,Buvette Imani,Small Business,Goma
+C0179,Pascal Byamungu,Individual,Goma
+C0180,Hôtel Jambo,Small Business,Kinshasa
+C0181,Jacques Mwamba,Individual,Goma
+C0182,Boutique Safari,Small Business,Goma
+C0183,Cantine Zawadi,Small Business,Bukavu
+C0184,Espérance Lukusa,Individual,Bukavu
+C0185,Joseph Tshibangu,Individual,Bukavu
+C0186,Cantine La Providence,Small Business,Goma
+C0187,Marie Safari,Individual,Bukavu
+C0188,Dieudonné Byamungu,Individual,Bukavu
+C0189,Jean Mpiana,Individual,Goma
+C0190,Alimentation Chez Mama Grace,Small Business,Bukavu
+C0191,Patrick Mwamba,Individual,Bukavu
+C0192,Béatrice Tshibangu,Individual,Kinshasa
+C0193,Alimentation Du Peuple,Small Business,Goma
+C0194,Restaurant La Providence,Small Business,Bukavu
+C0195,Patrick Mbuyi,Individual,Goma
+C0196,Grace Nsimba,Individual,Kinshasa
+C0197,Boutique Soleil,Small Business,Kinshasa
+C0198,Prosper Ngoy,Individual,Bukavu
+C0199,,Individual,Goma
+C0200,Trésor Kahindo,Individual,Goma
+C0201,Kiosque Zawadi,Small Business,Goma
+C0202,Alimentation Les Volcans,Small Business,Bukavu
+C0203,Nadine Kitoko,Individual,Goma
+C0204,Boutique Fraternité,Small Business,Goma
+C0205,Kiosque Tumaini,Small Business,Kinshasa
+C0206,Solange Mbuyi,Individual,Goma
+C0207,Trésor Ilunga,Individual,Kinshasa
+C0208,Marie Byamungu,Individual,Goma
+C0209,Chantal Mumbere,Individual,Bukavu
+C0210,Pascal Bahati,Individual,Kinshasa
+C0211,Chantal Mpiana,Individual,Bukavu
+C0212,Olivier Kasongo,Individual,Bukavu
+C0213,Solange Safari,Individual,Kinshasa
+C0214,Jean Banza,Individual,Kinshasa
+C0215,Esther Mukendi,Individual,Kinshasa
+C0216,Nadine Kasongo,Individual,Goma
+C0217,Jacques Nsimba,Individual,Kinshasa
+C0218,Restaurant Imani,Small Business,Goma
+C0219,Sylvie Cirhuza,Individual,Goma
+C0220,Aimé Cirhuza,Individual,Goma
+C0221,Sylvie Bahati,Individual,Goma
+C0222,Espérance Masudi,Individual,Kinshasa
+C0223,Grace Safari,Individual,Kinshasa
+C0224,Jacques Bahati,Individual,Kinshasa
+C0225,Kiosque Jambo,Small Business,Kinshasa
+C0226,Prosper Kahindo,Individual,Goma
+C0227,Buvette Du Peuple,Small Business,Kinshasa
+C0228,Olivier Byamungu,Individual,Bukavu
+C0229,Fiston Byamungu,Individual,Bukavu
+C0230,Aimé Mbuyi,Individual,Goma
+C0231,Restaurant Chez Papa Joseph,Small Business,Kinshasa
+C0232,Béatrice Nsimba,Individual,Goma
+C0233,Espérance Ngoy,Individual,Kinshasa
+C0234,Patrick Ilunga,Individual,Goma
+C0235,Kiosque Nyota,Small Business,Kinshasa
+C0236,Nadine Kahindo,Individual,Goma
+C0237,Esther Banza,Individual,Bukavu
+C0238,Joseph Banza,Individual,Goma
+C0239,Sylvie Mumbere,Individual,Goma
+C0240,Jean Mbuyi,Individual,Kinshasa
+C0241,Béatrice Katembo,Individual,Kinshasa
+C0242,Kiosque Espoir,Small Business,Bukavu
+C0243,Hôtel La Providence,Small Business,Kinshasa
+C0244,Dépôt Mapendo,Small Business,Kinshasa
+C0245,,Small Business,Goma
+C0246,Cantine Kivu Plaza,Small Business,KINSHASA
+C0247,Kiosque Le Lac,Small Business,Kinshasa
+C0248,Gloire Kitoko,Individual,Bukavu
+C0249,Fiston Ngoy,Individual,Goma
+C0250,Restaurant Tumaini,Small Business,kinshasa
+C0251,Olivier Mwamba,Individual,Kinshasa
+C0252,Marie Kahindo,Individual,Kinshasa
+C0253,Aimé Mukendi,Individual,Kinshasa
+C0254,Patrick Nsimba,Individual,Kinshasa
+C0255,Nadine Byamungu,Individual,Bukavu
+C0256,Jacques Kahindo,Individual,Goma
+C0257,Boutique Umoja,Small Business,Goma
+C0258,Pascal Murhula,Individual,Kinshasa
+C0259,Patrick Kahindo,Individual,Kinshasa
+C0260,Marie Ngoy,Individual,Bukavu
+C0261,Boutique Du Peuple,Small Business,Bukavu
+C0262,Cantine Le Lac,Small Business,Kinshasa
+C0263,Joseph Nsimba,Individual,Kinshasa
+C0264,Béatrice Bahati,Individual,Kinshasa
+C0265,Espérance Murhula,Individual,Kinshasa
+C0266,Espérance Mpiana,Individual,Bukavu
+C0267,Merveille Kitoko,Individual,Bukavu
+C0268,Nadine Lukusa,Individual,Goma
+C0269,Patrick Kambale,Individual,Kinshasa
+C0270,Chantal Safari,Individual,Kinshasa
+C0271,Béatrice Byamungu,Individual,Bukavu
+C0272,Solange Ngoy,Individual,Kinshasa
+C0273,Joseph Mpiana,Individual,Kinshasa
+C0274,Buvette Jambo,Small Business,Goma
+C0275,Clarisse Cirhuza,Individual,Goma
+C0276,Marie Baraka,Individual,Goma
+C0277,Clarisse Kahindo,Individual,Bukavu
+C0278,Trésor Byamungu,Individual,Goma
+C0279,Olivier Mukendi,Individual,Kinshasa
+C0280,Patrick Byamungu,Individual,Bukavu
+C0281,Merveille Mumbere,Individual,Goma
+C0282,Grossiste Amani,Small Business,Kinshasa
+C0283,Buvette Tumaini,Small Business,Kinshasa
+C0284,Buvette Zawadi,Small Business,Bukavu
+C0285,Trésor Murhula,Individual,Goma
+C0286,Dépôt Amani,Small Business,Goma
+C0287,Merveille Murhula,Individual,Kinshasa
+C0288,Aimé Byamungu,Individual,Bukavu
+C0289,Dieudonné Mpiana,Individual,Bukavu
+C0290,Gloire Mbuyi,Individual,Goma
+C0291,Kiosque Bienvenue,Small Business,Kinshasa
+C0292,Solange Banza,Individual,Goma
+C0293,Solange Murhula,Individual,Goma
+C0294,Épicerie Le Lac,Small Business,Kinshasa
+C0295,Sylvie Byamungu,Individual,Goma
+C0296,Alimentation Baraka,Small Business,Kinshasa
+C0297,Fiston Mbuyi,Individual,Goma
+C0298,Fiston Kasongo,Individual,Goma
+C0299,Jacques Mpiana,Individual,Bukavu
+C0300,Jean Katembo,Individual,Bukavu 
