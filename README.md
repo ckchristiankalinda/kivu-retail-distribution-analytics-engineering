@@ -91,7 +91,7 @@ The dataset represents a fictional retail business and is intended for analytica
 
 The solution follows a layered analytical architecture.
 
-![Data_architecture](docsi/data_architecture.png)
+![Data_architecture](docs/data_architecture.png)
 
 ### Data Transformation Layers
 
